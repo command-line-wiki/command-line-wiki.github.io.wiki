@@ -1,0 +1,11 @@
+= Bash
+
+Fist things first:
+
+    man man
+    man --help
+
+He info pages are very useful as well. You could start with
+
+    info sed
+
